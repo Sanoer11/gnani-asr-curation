@@ -1,0 +1,14 @@
+numpy
+soundfile
+requests
+python-dotenv
+jiwer
+indic-transliteration
+matplotlib
+torch
+transformers
+huggingface_hub
+onnxruntime
+silero-vad
+speechbrain==1.1.2
+mlx-whisper ; sys_platform == "darwin"
